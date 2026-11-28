@@ -39,8 +39,8 @@ export default function Header() {
         {/* Navigation */}
         <nav className="flex items-center gap-10 whitespace-nowrap">
 
-          <a
-            href="#about"
+          <Link 
+            href="/#about"
             className="
               text-sm
               uppercase
@@ -51,10 +51,10 @@ export default function Header() {
             "
           >
             About us
-          </a>
+          </Link>
 
-          <a
-            href="#concept"
+          <Link
+            href="/#concept"
             className="
               text-sm
               uppercase
@@ -65,10 +65,10 @@ export default function Header() {
             "
           >
             Concept
-          </a>
+          </Link>
 
-          <a
-            href="#deliverable"
+          <Link
+            href="/#deliverable"
             className="
               text-sm
               uppercase
@@ -79,10 +79,10 @@ export default function Header() {
             "
           >
             Deliverable
-          </a>
+          </Link>
 
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             className="
               text-sm
               uppercase
@@ -93,7 +93,7 @@ export default function Header() {
             "
           >
             Contact
-          </a>
+          </Link>
 
         </nav>
       </div>
